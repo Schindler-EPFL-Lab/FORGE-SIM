@@ -2,6 +2,7 @@
 __pycache__/
 config.json
 /.venv
+/.venv-space
 mlruns/
 mlflow.db
 outputs/
@@ -10,3 +11,7 @@ dataset/
 # The rule above is for the datasets' own `dataset/` folders and matches at any
 # depth, which would swallow the end-to-end experiment's dataset stage.
 !forge_sim/scripts/end_to_end/dataset/
+# The Hugging Face Space in space/ vendors the forge_sim and vggt packages
+# under space/vendor/ (regenerate with `python space/sync_vendor.py`) and
+# bundles the prepared buildinga_spring preset under space/preset/.
+results/

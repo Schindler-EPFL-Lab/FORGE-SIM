@@ -1,6 +1,8 @@
 # Forge Sim
 
-> Forge Sim is a library for spline-based shape and texture optimization as well as simulation based on Isogeometric Analysis (IGA).
+> **Interactive demo:** [`huggingface.co/spaces/MalcolmMielle/forge-sim`](https://huggingface.co/spaces/MalcolmMielle/forge-sim) — upload photos of an object or pick a prepared preset (buildingA_spring, woodshed) and watch the spline shape optimization run in your browser.
+
+Forge Sim is a library for spline-based shape and texture optimization as well as simulation based on Isogeometric Analysis (IGA).
 
 First, **shape optimization**:
 
@@ -94,6 +96,14 @@ They teach everything from making a small renderer to performing inverse design,
 
 For an introduction to splines, there are many good resources online, but it can also be useful to go into the tests and call the `visualize` method for curves and surfaces.
 Knot vectors can be changed and control points moved around to see how the resulting shape changes.
+
+### Interactive demo (Hugging Face Space)
+
+`space/` contains a Gradio demo that runs the pipeline above in the browser: upload
+photos of an object (camera poses are estimated with VGGT) or pick a prepared
+preset (`buildinga_spring`, `woodshed`), and watch the init-shape and full-shape optimization
+run live with progress renders and a loss curve. See `space/README.md` for deployment
+and `python space/app.py` to run it locally.
 
 ### Experiment tracking
 

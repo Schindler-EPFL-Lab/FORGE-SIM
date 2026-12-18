@@ -73,7 +73,11 @@ def show_comparison_with_reference(
 
     num_views = len(rendered_views)
     fig, axs = plt.subplots(
-        nrows=2, ncols=num_views, figsize=(3 * num_views + 1, 2 * 3), dpi=150
+        nrows=2,
+        ncols=num_views,
+        figsize=(3 * num_views + 1, 2 * 3),
+        dpi=150,
+        squeeze=False,
     )
 
     axs[0][0].set_title("Reference", y=0.3, x=-0.1, rotation=90, fontsize=16)
